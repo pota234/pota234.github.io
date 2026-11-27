@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Wealth Society: a student-led investing community built around learning together and sharing financial knowledge.">
+  <title>The Wealth Society — Amadeus Darwin Hadian</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .tws-page{--tws-bg:#173f30;--tws-hi:#c8d8c6;background:#f5f2e9;color:#17231d;min-height:100vh}
+    .tws-page .topbar{width:100%;margin:0;padding:17px max(28px,calc((100vw - 1120px)/2));box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}.tws-page .nav-links{display:flex;flex-wrap:wrap;gap:clamp(10px,1.6vw,20px);align-items:center}.tws-page .nav-links a{font-size:12px;white-space:nowrap}
+    .tws-back{display:inline-block;margin:34px 0 14px;color:#315443;font-size:11px;font-weight:700;text-decoration:none;border-bottom:1px solid #b7c0b5;padding-bottom:4px}
+    .tws-hero{position:relative;isolation:isolate;color:#f8f5eb;padding:58px clamp(22px,6vw,76px) 38px;}
+    .tws-hero:before{content:"";position:absolute;z-index:-2;inset-block:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(118deg,#173f30 0%,#204b39 52%,#183d30 100%)}
+    .tws-hero:after{content:none;display:none}
+    .tws-eyebrow{color:#c8d8c6;font-size:10px;letter-spacing:.17em;font-weight:750}
+    .tws-hero h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.075em;margin:18px 0 18px;max-width:850px}
+    .tws-hero>p{max-width:640px;color:#e0e8dd;font-size:16px;line-height:1.7}
+    .tws-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid rgba(255,255,255,.25);padding-top:20px;position:relative;z-index:1}
+    .tws-metrics div{display:flex;flex-direction:column;padding:0 20px;border-left:1px solid rgba(255,255,255,.22)}
+    .tws-metrics div:first-child{padding-left:0;border-left:0}
+    .tws-metrics strong{font-size:32px;line-height:1.2}.tws-metrics span{font-size:10px;color:#d4dfd2}
+    .tws-content{padding:14px 0 72px}.tws-content section{padding:27px 0;border-top:1px solid #dedfd5}
+    .tws-content h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.05em;margin:7px 0 14px;line-height:1.15}
+    .tws-content p{max-width:730px;font-size:14px;color:#59665d;line-height:1.7}
+    .tws-overline{font-size:9px;color:#315443;letter-spacing:.16em;font-weight:750}
+    .tws-philosophy{font-size:clamp(21px,3.2vw,32px)!important;line-height:1.4!important;color:#203e30!important;font-weight:650;letter-spacing:-.03em}
+    .tws-gold{color:#C8A95B}
+    .tws-photos{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;margin-top:20px}
+    .tws-photos figure{margin:0}.tws-photos img{display:block;width:100%;height:clamp(210px,34vw,370px);object-fit:cover;object-position:center 38%;border:1px solid #dedfd5}.tws-photos figcaption{font-size:10px;color:#69756d;margin-top:8px}
+    .tws-photos figure:nth-child(3):last-child{grid-column:1 / -1}.tws-photos figure:nth-child(3):last-child img{height:clamp(210px,28vw,300px)}
+    .tws-mentoring-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+    .tws-mentoring-gallery figure{margin:0;min-width:0}.tws-mentoring-gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;border:1px solid #dedfd5}
+    .tws-session-video{display:block;width:100%;aspect-ratio:16/9;max-height:560px;margin-top:22px;background:#173f30;border:1px solid #315443;object-fit:contain}
+    
+    
+    .tws-showcase{margin:20px 0 0}
+    
+    .tws-video{position:relative;width:100%;aspect-ratio:16/9;margin-top:22px;display:grid;place-items:center;background:#173f30;color:#f5f2e9;border:1px solid #315443;overflow:hidden}
+    .tws-video:before{content:"";width:0;height:0;border-top:13px solid transparent;border-bottom:13px solid transparent;border-left:20px solid #f5f2e9;opacity:.8}
+    .tws-video span{position:absolute;bottom:12px;left:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#d4dfd2}
+    .tws-footer{display:flex;justify-content:space-between;gap:20px;padding:24px 0 38px;border-top:1px solid #dedfd5;font-size:11px}
+    .tws-footer a{color:#315443;text-decoration:none;border-bottom:1px solid #b7c0b5;padding-bottom:3px}
+    .tws-brand{display:grid;grid-template-columns:minmax(0,1fr) 220px;grid-template-areas:"copy logo";align-items:center;gap:36px}.tws-brand>div{grid-area:copy}.tws-brand img{grid-area:logo;width:200px;height:200px;object-fit:contain;justify-self:end;border-radius:50%;border:1px solid rgba(199,164,91,.55);background:#f5f2e9;padding:10px;box-sizing:border-box}
+    .tws-mentoring{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-top:20px}
+    .tws-mentoring-slot{min-height:260px;border:1px dashed #9da99b;background:#eeeade;display:grid;place-items:center;text-align:center;color:#59665d;padding:25px;font-size:13px}
+    .tws-metrics span{font-size:14px}.tws-photos figcaption{font-size:13px}.tws-overline{font-size:12px}.tws-metrics div:nth-child(1) strong{color:#f5f2e9}.tws-metrics div:nth-child(2) strong{color:#d6bd7e}.tws-metrics div:nth-child(3) strong{color:#c8d8c6}
+    @media(max-width:800px){.tws-mentoring-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:650px){.tws-page .topbar{margin:0;padding:13px 18px;flex-wrap:wrap}.tws-page .nav-links{width:100%;gap:14px}.tws-page .nav-links.open{display:flex}.tws-metrics span{font-size:11px;line-height:1.4}.tws-metrics div{padding-inline:10px}.tws-photos{grid-template-columns:1fr 1fr;gap:9px}.tws-photos img{height:155px;max-height:155px}.tws-photos figure:nth-child(3):last-child img{height:155px}.tws-photos figcaption{font-size:12px;line-height:1.45}.tws-session-video{margin-top:18px}.tws-mentoring-gallery{gap:9px}.tws-content{padding-top:35px}.tws-footer{flex-direction:column}.tws-brand{grid-template-columns:1fr 105px;grid-template-areas:"copy logo";gap:14px}.tws-brand img{width:100px;height:100px;justify-self:end}}
+  .tws-content p{text-align:justify;text-justify:inter-word;hyphens:auto}.tws-content .tws-philosophy{text-align:left;hyphens:none}.tws-showcase-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:24px;align-items:center;margin-top:14px}.tws-showcase-copy p{max-width:none}.tws-showcase-video .tws-session-video{display:block;width:100%;max-width:520px;aspect-ratio:16/9;max-height:290px;margin:0 auto;object-fit:contain;background:#f5f2e9;border:1px solid #dedfd5;border-radius:9px}.tws-session-video{display:block;width:min(100%,640px);aspect-ratio:16/9;max-height:360px;margin:22px auto 0;object-fit:contain;background:#f5f2e9;border:1px solid #dedfd5;border-radius:9px}.tws-editorial-gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:210px 210px;gap:12px;margin-top:20px}.tws-editorial-gallery figure{margin:0;min-width:0;overflow:hidden;border:1px solid #dedfd5;border-radius:8px;background:#eeeade}.tws-editorial-gallery img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.tws-editorial-gallery figure:first-child{grid-row:span 2}.tws-editorial-gallery figure:nth-child(2){grid-column:2/4}.tws-purpose{margin:22px auto 0;max-width:440px}.tws-purpose img{display:block;width:auto;height:auto;max-width:100%;max-height:640px;margin:auto;object-fit:contain;border:1px solid #dedfd5;border-radius:9px}.tws-purpose figcaption{text-align:left;font-size:13px;color:#59665d;line-height:1.5;margin-top:9px}@media(max-width:800px){.tws-showcase-layout{grid-template-columns:1fr;gap:14px}.tws-showcase-video .tws-session-video{max-width:520px}.tws-editorial-gallery{grid-template-rows:180px 180px}}@media(max-width:650px){.tws-editorial-gallery{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px 150px;gap:8px}.tws-editorial-gallery figure:first-child{grid-row:span 2}.tws-editorial-gallery figure:nth-child(2){grid-column:1/-1}.tws-showcase-layout{gap:14px}}
+  .tws-session-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:24px;align-items:center;margin-top:14px}.tws-session-copy p{max-width:none}.tws-session-video-wrap{min-width:0}.tws-session-layout .tws-session-video{width:100%;max-width:520px;max-height:292px;margin:0 auto;aspect-ratio:16/9;background:#f5f2e9;border:1px solid #dedfd5;border-radius:9px;object-fit:contain}.tws-editorial-gallery{display:grid;grid-template-columns:1fr 1fr 1.35fr;grid-template-rows:210px 210px;gap:12px;margin-top:20px}.tws-editorial-gallery figure{margin:0;min-width:0;overflow:hidden;border:1px solid #dedfd5;border-radius:8px;background:#eeeade}.tws-editorial-gallery img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.tws-editorial-gallery figure:nth-child(1){grid-row:span 2}.tws-editorial-gallery figure:nth-child(2){grid-row:span 2}.tws-editorial-gallery figure:nth-child(1) img,.tws-editorial-gallery figure:nth-child(2) img{object-fit:contain}.tws-editorial-gallery figure:nth-child(3){grid-column:3;grid-row:1}.tws-editorial-gallery figure:nth-child(4){grid-column:3;grid-row:2}.tws-mentoring-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.65fr);gap:24px;align-items:start;margin-top:18px}.tws-mentoring-copy p{max-width:none}.tws-purpose{margin:0 auto;max-width:360px}.tws-purpose img{display:block;width:auto;height:auto;max-width:100%;max-height:600px;margin:auto;object-fit:contain;border:1px solid #dedfd5;border-radius:9px}.tws-purpose figcaption{text-align:left;font-size:13px;color:#59665d;line-height:1.5;margin-top:9px}.tws-mentoring-layout .tws-philosophy{text-align:left}@media(max-width:760px){.tws-session-layout,.tws-mentoring-layout{grid-template-columns:1fr;gap:15px}.tws-session-layout .tws-session-video{margin:0 auto}.tws-purpose{max-width:280px}.tws-editorial-gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 180px;gap:9px}.tws-editorial-gallery figure:nth-child(1){grid-row:1/3}.tws-editorial-gallery figure:nth-child(2){grid-row:1/3;grid-column:2}.tws-editorial-gallery figure:nth-child(3){grid-column:1;grid-row:3}.tws-editorial-gallery figure:nth-child(4){grid-column:2;grid-row:3}}
+/* v12 layout refinements */
+.tws-content section{padding-top:22px}
+.tws-content section>.tws-overline{display:block;margin:0 0 5px}
+.tws-content .tws-philosophy{margin-top:4px}
+.tws-showcase-layout{margin-top:4px}
+.tws-showcase-copy{grid-column:2;grid-row:1}
+.tws-showcase-video{grid-column:1;grid-row:1;align-self:center}
+.tws-session-layout{margin-top:4px}
+.tws-editorial-gallery{grid-template-columns:minmax(0,9fr) minmax(0,9fr) minmax(0,20fr);grid-template-rows:repeat(2,minmax(0,1fr));aspect-ratio:2.375;overflow:hidden;min-width:0}
+.tws-editorial-gallery figure{min-width:0;min-height:0}
+.tws-editorial-gallery figure:nth-child(1),.tws-editorial-gallery figure:nth-child(2){grid-row:1/3;grid-column:auto;aspect-ratio:9/16}
+.tws-editorial-gallery figure:nth-child(1){grid-column:1}
+.tws-editorial-gallery figure:nth-child(2){grid-column:2}
+.tws-editorial-gallery figure:nth-child(3){grid-column:3;grid-row:1}
+.tws-editorial-gallery figure:nth-child(4){grid-column:3;grid-row:2}
+.tws-editorial-gallery figure:nth-child(1) img,.tws-editorial-gallery figure:nth-child(2) img{object-fit:cover}
+.tws-editorial-gallery figure:nth-child(3) img,.tws-editorial-gallery figure:nth-child(4) img{object-fit:cover}
+@media(max-width:800px){.tws-showcase-layout{grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr)}.tws-showcase-copy{grid-column:2;grid-row:1}.tws-showcase-video{grid-column:1;grid-row:1}.tws-editorial-gallery{aspect-ratio:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;overflow:visible}.tws-editorial-gallery figure:nth-child(1),.tws-editorial-gallery figure:nth-child(2){grid-row:auto;grid-column:auto;aspect-ratio:9/16}.tws-editorial-gallery figure:nth-child(3),.tws-editorial-gallery figure:nth-child(4){grid-column:1/-1;aspect-ratio:16/9}.tws-editorial-gallery img{height:100%}}
+@media(max-width:650px){.tws-showcase-layout{grid-template-columns:1fr}.tws-showcase-copy{grid-column:1;grid-row:1}.tws-showcase-video{grid-column:1;grid-row:2}.tws-editorial-gallery{gap:8px}}
+/* v12.1 refinements */
+#why-i-started{background:#f5f2e9}#approach{background:#f8f6ef}#showcase{background:#f3f0e7}#sessions{background:#f7f4ec}#mentoring{background:#f0ede4}
+#why-i-started,#approach,#showcase,#sessions,#mentoring{scroll-margin-top:88px}
+.tws-content section>.tws-overline{margin-bottom:4px}.tws-content .tws-philosophy{margin-top:4px}
+.tws-showcase-layout{grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);column-gap:16px}
+.tws-showcase-video{grid-column:1;grid-row:1}.tws-showcase-copy{grid-column:2;grid-row:1}
+.tws-showcase-copy p{max-width:none}
+.tws-editorial-gallery{grid-template-columns:minmax(0,9fr) minmax(0,20fr) minmax(0,9fr);grid-template-rows:repeat(2,minmax(0,1fr));aspect-ratio:2.375}
+.tws-editorial-gallery figure:nth-child(1){grid-column:3;grid-row:1/3}
+.tws-editorial-gallery figure:nth-child(2){grid-column:1;grid-row:1/3}
+.tws-editorial-gallery figure:nth-child(3){grid-column:2;grid-row:1}
+.tws-editorial-gallery figure:nth-child(4){grid-column:2;grid-row:2}
+.tws-editorial-gallery figure:nth-child(1) img,.tws-editorial-gallery figure:nth-child(2) img{object-fit:cover}
+@media(max-width:800px){.tws-showcase-layout{grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);column-gap:14px}.tws-showcase-video{grid-column:1;grid-row:1}.tws-showcase-copy{grid-column:2;grid-row:1}.tws-editorial-gallery{grid-template-columns:1fr 1fr;grid-template-rows:260px 260px auto auto;aspect-ratio:auto}.tws-editorial-gallery figure:nth-child(1){grid-column:2;grid-row:1/3}.tws-editorial-gallery figure:nth-child(2){grid-column:1;grid-row:1/3}.tws-editorial-gallery figure:nth-child(3){grid-column:1/-1;grid-row:3}.tws-editorial-gallery figure:nth-child(4){grid-column:1/-1;grid-row:4}}
+@media(max-width:650px){.tws-showcase-layout{grid-template-columns:1fr}.tws-showcase-copy{grid-column:1;grid-row:1}.tws-showcase-video{grid-column:1;grid-row:2}.tws-editorial-gallery figure:nth-child(1){grid-column:2;grid-row:1/3}.tws-editorial-gallery figure:nth-child(2){grid-column:1;grid-row:1/3}.tws-editorial-gallery figure:nth-child(3){grid-column:1;grid-row:3}.tws-editorial-gallery figure:nth-child(4){grid-column:2;grid-row:3}}
+/* Final section and poster refinements */
+.tws-content section{position:relative;isolation:isolate;background:transparent}
+.tws-content section::before{content:"";position:absolute;z-index:-1;inset:0;left:50%;width:100vw;transform:translateX(-50%);background:var(--tws-section-bg,#f5f2e9)}
+#why-i-started{--tws-section-bg:#F5F2E9;border-top:0!important}
+#approach{--tws-section-bg:#EEECE2}
+#showcase{--tws-section-bg:#F5F2E9}
+#sessions{--tws-section-bg:#EAEDE4}
+#mentoring{--tws-section-bg:#173F30;color:#F5F2E9}
+#mentoring .tws-overline{color:#D6BD7E}
+#mentoring .tws-philosophy{color:#F5F2E9!important}
+#mentoring p:not(.tws-philosophy){color:#E8EDE5}
+#mentoring .tws-purpose figcaption{color:#F5F2E9}
+#mentoring .tws-purpose img,#mentoring .tws-mentoring-gallery img{border-color:rgba(214,189,126,.5)}
+.tws-origin-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:32px;align-items:start}
+.tws-origin-copy{min-width:0}.tws-origin-copy h2{margin-top:7px}.tws-origin-poster{display:block;width:100%;height:auto;max-width:440px;justify-self:end;object-fit:contain;border:0;background:transparent;padding:0}
+#why-i-started .tws-origin-copy p{max-width:none}.tws-showcase>.tws-overline{text-align:right}.tws-showcase-copy .tws-philosophy{text-align:right}
+#why-i-started p{margin-top:12px;margin-bottom:12px}
+.tws-content section>.tws-overline{margin-bottom:3px}
+.tws-content .tws-philosophy{margin-bottom:8px}
+@media(max-width:760px){.tws-origin-layout{grid-template-columns:1fr;gap:16px}.tws-origin-poster{width:min(100%,400px);justify-self:center}.tws-showcase>.tws-overline{text-align:left}.tws-showcase-copy .tws-philosophy{text-align:left}}
+/* Poster placement and final image refinements */
+.tws-philosophy-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:22px;align-items:center}
+.tws-philosophy-copy{min-width:0}
+.tws-philosophy-layout .tws-overline{margin-bottom:4px}
+.tws-philosophy-layout .tws-philosophy{margin-top:4px}.tws-unbreakable{white-space:nowrap}@media(min-width:1100px){.tws-first-sentence{white-space:nowrap}}
+.tws-origin-poster{display:none}
+.tws-philosophy-layout .tws-origin-poster{display:block;width:100%;max-width:300px;height:auto;justify-self:end;object-fit:contain;border:0;background:transparent;padding:0}
+#showcase>.tws-overline{text-align:right}
+#mentoring .tws-purpose{max-width:280px}#mentoring .tws-purpose figcaption{text-align:center;color:#AEB7B0}
+#mentoring .tws-purpose img,#mentoring .tws-mentoring-gallery img{border:0!important;outline:0;background:transparent}
+#mentoring .tws-mentoring-gallery figure{border:0;background:transparent}
+@media(max-width:760px){.tws-philosophy-layout{grid-template-columns:1fr;gap:14px}.tws-philosophy-layout .tws-origin-poster{width:min(100%,300px);justify-self:center}#showcase>.tws-overline{text-align:left}}
+</style>
+</head>
+<body class="tws-page">
+  <nav class="topbar" aria-label="Main navigation"><a class="brand" href="../index.html">ADH<span> / </span>PERSONAL NOTES</a><div class="nav-links"><a href="../index.html#wealth-society">Back to TWS overview</a><a href="#why-i-started">Why I started</a><a href="#approach">Our approach</a><a href="#showcase">Introduction</a><a href="#sessions">Large group sessions</a><a href="#mentoring">Personalized sessions</a><a href="../index.html">Home</a></div></nav>
+  <main class="wrap">
+    <a class="tws-back" href="../index.html#wealth-society">← Back to the portfolio</a>
+    <header class="tws-hero"><div class="tws-brand"><img src="../assets/tws-official-logo.png" alt="The Wealth Society official logo"><div><div class="tws-eyebrow">STUDENT-LED INITIATIVE · CO-FOUNDER</div><h1>The Wealth Society.</h1></div></div><p>A student investing community creating an approachable place to explore financial markets, ask questions and learn from one another.</p><div class="tws-metrics" aria-label="The Wealth Society in numbers"><div><strong>110</strong><span>Recruitment responses</span></div><div><strong>56</strong><span>First-session attendees</span></div><div><strong>7+</strong><span>Personalized sessions conducted</span></div></div></header>
+    <div class="tws-content">
+      <section id="why-i-started"><div class="tws-origin-copy"><h2>Why I started</h2><p>My motivation in creating The Wealth Society began with something much closer to home.</p><p>During the pandemic, my family unexpectedly faced financial hardship and struggled with substantial debt. It made me realize how easily financial uncertainty can affect a family, especially when the knowledge needed to navigate it is not readily available.</p><p>I began educating myself about money and investing. What started as an effort to understand these subjects for myself gradually turned to something I wanted to share with others.</p><p>I realized that many students might feel similarly lost, viewing investing as unnecessarily complicated or something only people in finance understand. I wanted to make that first step easier.</p><p>That motivation eventually became The Wealth Society: a place where students could learn about money and long-term investing, and develop the confidence to make more informed financial decisions.</p></div></section>
+      <section id="approach"><div class="tws-philosophy-layout"><div class="tws-philosophy-copy"><div class="tws-overline">01 / OUR PHILOSOPHY</div><p class="tws-philosophy"><span class="tws-first-sentence">Learn not only how to invest, but how <span class="tws-unbreakable">to <span class="tws-gold">think</span>.</span></span><br><span class="tws-gold">Build</span> for the long term.</p><p>We believe financial literacy is more than simply understanding money or learning how to invest. It is about developing the knowledge, discipline, and independent judgement to make rational decisions over the long term.</p><p>Through our easy-to-understand lessons teaching fundamental investing principles, we want to help curious students become more confident and thoughtful decision-makers, regardless of where they begin.</p></div><img class="tws-origin-poster" src="../assets/tws-intro-poster.png" alt="The Wealth Society introductory poster"></div></section>
+      <section id="showcase"><div class="tws-overline">02 / INTRODUCING THE CLUB</div><div class="tws-showcase-layout"><div class="tws-showcase-copy"><p class="tws-philosophy">An idea <span class="tws-gold">shared</span> with 400+ students.</p><p>We introduced The Wealth Society during our school's extracurricular showcase, delivering a presentation to over 400 Grade 10 and Grade 11 students.</p><p>Through Nicholas' story about the three different stages of wealth, we introduced the importance of financial literacy and the idea that wealth can be built by allowing money to work over time.</p><p>My part of the presentation focused on time as an asset and the power of compounding. I wanted students to understand that starting early gives their knowledge, habits, and investments more time to grow. I also emphasized that financial education should be accessible to everyone, especially those with no prior investing experience.</p></div><div class="tws-showcase-video"><video class="tws-session-video" controls playsinline preload="metadata" aria-label="The Wealth Society introductory presentation video"><source src="../assets/tws-introduction-trim.mp4" type="video/mp4"></video></div></div></section>
+      <section id="sessions"><div class="tws-overline">03 / LEARNING TOGETHER</div><div class="tws-session-layout"><div class="tws-session-copy"><p class="tws-philosophy">Making investing <span class="tws-gold">approachable</span>, one session at a time.</p><p>We began by introducing students to the fundamentals of investing through two introductory group sessions.</p><p>Our first session explored why investing matters. We covered the power of compounding, the importance of time, and the discipline required to invest for the long term. In the second, we moved from theory to practice, introducing individual stocks, index funds, and practical steps in getting started.</p><p>Working alongside Nicholas, I prepared the teaching materials and took turns delivering the presentations. I also helped coordinate the sessions, including arranging the venue, while leaving time at the end for students to ask questions.</p><p>What I enjoyed most was seeing so many young Grade 10 students approach the sessions with genuine curiosity. Many were completely new to investing, and their questions often began with something simple: how do I get started? Making these unfamiliar ideas feel accessible was exactly what we hoped to achieve.</p><p>For the next session, we plan to cover competitive advantages that make a company stand out, as well as investor psychology and investor mindsets.</p></div><div class="tws-session-video-wrap"><video class="tws-session-video" controls playsinline preload="metadata" aria-label="Video from The Wealth Society first group session"><source src="../assets/tws-first-session-video.mp4" type="video/mp4"></video></div></div><div class="tws-editorial-gallery"><figure><img src="../assets/tws-first-session-presentation-updated.webp" alt="A Wealth Society co-founder presenting during the first group session"></figure><figure><img src="../assets/tws-first-session-aura.webp" alt="A first-session presentation slide"></figure><figure><img src="../assets/tws-first-session-qa-audience.webp" alt="A student asks a question during the first group session"></figure><figure><img src="../assets/tws-first-session-qa-slide.webp" alt="The Q&amp;A slide during the first group session"></figure></div></section>
+      <section id="mentoring"><div class="tws-overline">04 / INDIVIDUAL MENTORING</div><div class="tws-mentoring-layout"><div class="tws-mentoring-copy"><p class="tws-philosophy">Guidance that goes <span class="tws-gold">beyond</span> the group sessions.</p><p>Beyond our group sessions, Nicholas and I held individual mentoring sessions for students who wanted to explore investing further or had questions of their own.</p><p>Unlike our group presentations, these were informal, personalized conversations that lasted around two hours. Students could bring up anything they were curious about, from understanding basic investing concepts to navigating their own experiences in the market. We would explain what we knew, work through their questions, and help them think through different situations.</p><p>Some students were completely new to investing, while others had already started building their own portfolios and needed guidance when facing challenges, such as periods of underperformance.</p><p>Of all the things we did through The Wealth Society, these individual conversations are some of the most meaningful to me. I loved hearing students ask questions out of genuine curiosity and watching them become more comfortable with concepts they had previously found unfamiliar. Knowing that I could share what I had learned and help others gave me a sense of purpose. These sessions reminded me that I did not need to know everything to make a meaningful impact; I could still help others while continuing to learn alongside them.</p><p>Through these sessions, we hoped to become approachable guides whom students could turn to when they felt uncertain, needed clarification, or simply wanted to understand something better.</p></div><figure class="tws-purpose"><img src="../assets/TWS One-on-One purpose.png" alt="Redacted WhatsApp conversation about mentoring students"><figcaption>A conversation with Nicholas after a personalized session with 3 Grade 10 students.</figcaption></figure></div><div class="tws-mentoring-gallery"><figure><img src="../assets/tws-mentoring-1.webp" alt="Students gathered around a table during an informal meetup"></figure><figure><img src="../assets/tws-mentoring-2.webp" alt="Wealth Society students meeting outside a group session"></figure><figure><img src="../assets/tws-mentoring-3.webp" alt="Students talking together at a café"></figure><figure><img src="../assets/tws-mentoring-4.webp" alt="Students sharing a conversation at a café"></figure><figure><img src="../assets/tws-mentoring-5.webp" alt="Students smiling together during a Wealth Society meetup"></figure><figure><img src="../assets/tws-mentoring-6.webp" alt="Students meeting together in a café"></figure></div></section>
+    </div>
+    <footer class="tws-footer"><a href="../index.html#wealth-society">← The Wealth Society overview</a><a href="../index.html#lsis">Explore the separate LSIS project ↗</a></footer>
+  </main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
