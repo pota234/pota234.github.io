@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A historical study of high-ROIC stock selection, portfolio construction, returns, random comparisons, and concentration.">
+  <title>High-ROIC Stock Selection — Independent Research</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="research-page-body">
+  <main class="wrap research-case">
+    <nav class="topbar" aria-label="Research page navigation">
+      <a class="brand" href="../index.html">ADH <span>/</span> Research</a>
+      <div class="nav-links">
+        <a href="../index.html#research">Portfolio</a>
+        <a href="#overview">Overview</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#results">Results</a>
+        <a href="#limitations">Limitations</a>
+        <a href="#materials">Materials</a>
+      </div>
+    </nav>
+
+    <header class="research-hero" id="top">
+      <div class="eyebrow">Independent Research / US equities</div>
+      <h1>High-ROIC<br><em>Stock Selection</em></h1>
+      <p>Can return on invested capital help identify stocks that outperform the broader market? This historical study tests a quarterly high-ROIC selection process and a fixed buy-and-hold version of its initial portfolio.</p>
+    </header>
+
+    <section class="research-page-section" id="overview">
+      <div class="research-page-label">01 / Research Overview</div>
+      <h2>Looking beyond earnings growth.</h2>
+      <div class="research-page-copy">
+        <p>Revenue and earnings show the scale and direction of a company's results, but do not necessarily show how efficiently it uses the capital invested in its business. Return on Invested Capital (ROIC) offers one way to examine that efficiency.</p>
+        <p>The underlying idea is that companies allocating capital efficiently may have stronger business economics. But a good business is not automatically a good investment: stock returns also depend on valuation, market expectations, and future performance.</p>
+      </div>
+      <div class="research-question"><span>Central research question</span><p>Did a portfolio selecting high-ROIC securities from the historically reconstructed top 100 US companies by market capitalization outperform an equal-weighted top-100 control portfolio?</p></div>
+      <p class="research-page-note">This is a historical, descriptive investigation of one set of rules over one observed period. It is not proof of a universal investment rule.</p>
+    </section>
+
+    <section class="research-page-section research-page-alt" id="methodology">
+      <div class="research-page-label">02 / Research Methodology</div>
+      <h2>Rules defined before returns were compared.</h2>
+      <div class="research-method-grid">
+        <article><h3>Investment universe</h3><p>At each historical quarterly formation date, the study reconstructed the 100 largest individual securities by market capitalization. The control portfolio held all 100 at equal weights of 1%.</p></article>
+        <article><h3>ROIC selection</h3><p>ROIC readings came from Sharadar's ART dataset. A financial observation was eligible only if its filing or availability date was on or before the formation date. Up to 20 securities with the highest eligible readings were selected and equally weighted. If fewer than 20 qualified, the remaining positions were left unfilled.</p></article>
+        <article><h3>Formation and timing</h3><p>The quarterly strategy refreshed its selection every quarter. Signals became effective at the first NYSE trading close strictly after each formation date. Weights drifted with market movements between rebalances and reset on quarterly effective dates.</p></article>
+        <article><h3>Transaction costs and benchmark</h3><p>Costs were tested at 0%, 0.10%, and 0.25% of traded notional, including initial portfolio establishment. SPY was used as an ETF benchmark with adjusted-price returns; it is not an official S&amp;P 500 index-return series.</p></article>
+      </div>
+      <details class="research-method-details">
+        <summary>More on the observation period and implementation</summary>
+        <div class="research-page-copy">
+          <p>The observation period ran from January 4, 2022 to November 18, 2026, covering 1,224 market-return observations and 20 quarterly formations. The first formation had 17 eligible holdings rather than the intended 20; the selection was documented as-is rather than filled with additional securities.</p>
+          <p>Portfolio weights reset on quarterly effective dates and drifted between those dates. The saved quarterly performance results were independently recalculated and reconciled against the underlying daily observations. The daily series and quarterly result files were not included in the supplied website folder, so this page does not publish a quarterly strategy return.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="research-page-section" id="approaches">
+      <div class="research-page-label">03 / Two Portfolio Approaches</div>
+      <h2>A refreshed signal and a fixed cohort.</h2>
+      <div class="research-approach-grid">
+        <article><span>Quarterly strategy</span><h3>Refresh the ROIC selection</h3><p>Each quarter, the strategy selected up to 20 securities using eligible ROIC information available by that formation date. This tests a recurring selection process as new financial information becomes available.</p><p>The saved performance results were independently recalculated and reconciled against daily observations. The supplied website files do not include its return series or summary values.</p></article>
+        <article><span>Buy-and-hold strategy</span><h3>Hold the initial 17</h3><p>The initial selection of 17 eligible companies was equally weighted at approximately 5.88% each and held from January 3, 2022 to November 18, 2026 without subsequent rebalancing.</p><p>This approach changes both the signal policy and the trading policy: it keeps the initial cohort fixed instead of refreshing the selection quarterly.</p></article>
+      </div>
+    </section>
+
+    <section class="research-page-section research-page-alt" id="results">
+      <div class="research-page-label">04 / Performance Results</div>
+      <h2>The initial buy-and-hold cohort outperformed.</h2>
+      <p class="research-section-deck">Cumulative returns from January 3, 2022 to November 18, 2026, after 0.10% initial transaction costs.</p>
+      <div class="research-return-chart" role="img" aria-label="Cumulative return comparison: High-ROIC Buy-and-Hold 91.67 percent, Equal-weighted Top-100 Control 57.91 percent, SPY ETF 62.87 percent. These are period-end results, not a daily performance series.">
+        <div class="research-return-row"><span>High-ROIC Buy-and-Hold</span><div class="research-bar-track"><i style="--bar:91.67%"></i></div><b>91.67%</b></div>
+        <div class="research-return-row"><span>Equal-weighted Top-100 Control</span><div class="research-bar-track"><i style="--bar:57.91%"></i></div><b>57.91%</b></div>
+        <div class="research-return-row"><span>SPY ETF</span><div class="research-bar-track"><i style="--bar:62.87%"></i></div><b>62.87%</b></div>
+      </div>
+      <p class="research-chart-caption">The bars show reported period-end returns on a common 0–100% scale. They do not represent a daily cumulative-return curve.</p>
+      <div class="research-risk-table-wrap"><table class="research-table"><caption>Risk metrics over the same period</caption><thead><tr><th scope="col">Portfolio</th><th scope="col">Annualized volatility</th><th scope="col">Maximum drawdown</th></tr></thead><tbody><tr><th scope="row">High-ROIC Buy-and-Hold</th><td>21.49%</td><td>−30.79%</td></tr><tr><th scope="row">Equal-weighted Top-100 Control</th><td>15.29%</td><td>−24.38%</td></tr></tbody></table></div>
+      <p>The higher historical return came with greater volatility and a deeper drawdown than the equal-weighted control.</p>
+    </section>
+
+    <section class="research-page-section" id="random-comparison">
+      <div class="research-page-label">05 / Random Portfolio Comparison</div>
+      <h2>How did it compare with random selection?</h2>
+      <p>A successful backtest alone does not show that its selection method was useful. To add context, the research compared the initial high-ROIC portfolio with 1,000 random portfolios of 17 unique securities drawn from the same initial universe of 100 companies.</p>
+      <p>Random portfolios used the same establishment date, fixed-holdings approach, adjusted-price return convention, and 0.10% initial transaction-cost assumption. Selection did not use ROIC or subsequent stock returns.</p>
+      <div class="research-random-grid">
+        <div><strong>57.43%</strong><span>Average random return</span></div>
+        <div><strong>56.35%</strong><span>Median random return</span></div>
+        <div><strong>23.12–96.23%</strong><span>5th–95th percentile range</span></div>
+        <div><strong>92.8th</strong><span>High-ROIC portfolio's empirical percentile</span></div>
+      </div>
+      <div class="research-random-result"><span>91.67% high-ROIC buy-and-hold</span><span>7.2% of random portfolios strictly outperformed it</span></div>
+      <p class="research-page-note">This is a conditional comparison within one historical universe and period. It is not a formal statistical significance test or independent validation. Individual random-portfolio results were not included in the supplied website files, so no histogram is shown.</p>
+    </section>
+
+    <section class="research-page-section research-page-alt" id="robustness">
+      <div class="research-page-label">06 / Robustness and Concentration</div>
+      <h2>A few holdings mattered substantially.</h2>
+      <p>The five largest positive contributors accounted for 79.07% of all positive contributions. Leave-one-out checks show how the buy-and-hold return changed when selected holdings were excluded retrospectively.</p>
+      <div class="research-leave-chart" role="img" aria-label="Leave-one-out cumulative returns: no exclusion 91.67 percent, AVGO excluded 67.47 percent, NVDA excluded 72.22 percent, WMT excluded 86.16 percent, AMAT excluded 89.33 percent.">
+        <div class="research-leave-row"><span>None excluded</span><div class="research-bar-track"><i style="--bar:91.67%"></i></div><b>91.67%</b></div>
+        <div class="research-leave-row"><span>AVGO excluded</span><div class="research-bar-track"><i style="--bar:67.47%"></i></div><b>67.47%</b></div>
+        <div class="research-leave-row"><span>NVDA excluded</span><div class="research-bar-track"><i style="--bar:72.22%"></i></div><b>72.22%</b></div>
+        <div class="research-leave-row"><span>WMT excluded</span><div class="research-bar-track"><i style="--bar:86.16%"></i></div><b>86.16%</b></div>
+        <div class="research-leave-row"><span>AMAT excluded</span><div class="research-bar-track"><i style="--bar:89.33%"></i></div><b>89.33%</b></div>
+      </div>
+      <p class="research-chart-caption">Period-end buy-and-hold cumulative return after excluding the named holding; 0–100% scale.</p>
+      <p>Excluding AVGO reduced the result by 24.20 percentage points; excluding NVDA reduced it by 19.45 percentage points. These are retrospective diagnostics, not investable rules that could have been known in advance.</p>
+      <p class="research-page-note">Per-company contribution values were not included in the supplied website files, so a contribution chart cannot be reproduced from the available materials.</p>
+    </section>
+
+    <section class="research-page-section" id="limitations">
+      <div class="research-page-label">07 / Limitations</div>
+      <h2>What the result cannot establish.</h2>
+      <div class="research-limitations">
+        <article><h3>A limited historical sample</h3><p>The buy-and-hold result comes from one initial cohort over roughly five years, alongside 20 quarterly formations. A result from this period may depend on the market conditions and specific companies included.</p></article>
+        <article><h3>Concentrated returns</h3><p>AVGO and NVDA exclusions materially reduce the result, and the five largest positive contributors made up 79.07% of positive contributions. This means the aggregate return does not describe a broadly uniform outcome across holdings.</p></article>
+        <article><h3>Historical universe reconstruction</h3><p>Market-cap rankings depend on identifier continuity and the treatment of delisted securities. Gaps in historical data coverage can create survivorship-related constraints and affect which securities appear eligible.</p></article>
+        <article><h3>Sector and industry context</h3><p>Complete historical sector and industry classifications were unavailable. The analysis therefore cannot fully separate ROIC selection effects from sector composition or changing industry exposures.</p></article>
+        <article><h3>SPY is an ETF proxy</h3><p>SPY adjusted-price returns provide an investable ETF comparison, not an official S&amp;P 500 index-return series. The benchmark's structure and expenses differ from an index calculation.</p></article>
+        <article><h3>No causal or predictive claim</h3><p>The descriptive backtest and conditional random comparison do not establish causation, statistical significance, or general predictive power for ROIC. Future returns may differ from the historical sample.</p></article>
+      </div>
+    </section>
+
+    <section class="research-page-section research-page-alt" id="conclusion">
+      <div class="research-page-label">08 / Conclusion</div>
+      <h2>Encouraging history, open questions.</h2>
+      <div class="research-page-copy">
+        <p>The initial high-ROIC buy-and-hold portfolio outperformed the equal-weighted top-100 control and SPY over the observed period. It also ranked above most of the 1,000 random portfolios drawn from the same initial universe.</p>
+        <p>However, a small number of exceptional holdings materially influenced the result. The random comparison was conditional on one universe and one period, and the available evidence does not establish a general predictive relationship between ROIC and future stock returns.</p>
+        <p>The most defensible conclusion is that this particular high-ROIC selection process produced strong historical results under the tested assumptions, while leaving important questions about concentration, robustness, and predictive power unresolved.</p>
+        <p>The most valuable part of the project was learning how to make a backtest credible: reconstructing historical information, defining portfolio rules, validating calculations, comparing against alternatives, and examining weaknesses rather than focusing only on positive results.</p>
+      </div>
+    </section>
+
+    <section class="research-page-section" id="materials">
+      <div class="research-page-label">09 / Research Materials</div>
+      <h2>Source files and supporting analysis.</h2>
+      <p>Read or download the original research reports below. The figures are the original visualizations supplied with the analysis; select a preview to open its full-size image or download the PNG.</p>
+
+      <div class="research-archive-groups">
+        <section class="research-archive-group">
+          <h3>A. Research Overview</h3>
+          <div class="research-archive-list">
+            <article class="research-archive-row"><div><strong>Final research summary</strong><p>The consolidated research document covering the question, methodology, findings, robustness analysis, limitations, and conclusion.</p></div><div class="research-file-links"><a href="../reports/a1_final_research_summary.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/a1_final_research_summary.md" download>Download .md ↓</a></div></article>
+          </div>
+        </section>
+
+        <section class="research-archive-group">
+          <h3>B. Portfolio Performance</h3>
+          <div class="research-archive-list">
+            <article class="research-archive-row"><div><strong>Quarterly performance analysis</strong><p>Historical results for the quarterly high-ROIC strategy, including returns, annual outcomes, and transaction-cost sensitivity.</p></div><div class="research-file-links"><a href="../reports/a1_performance_analysis.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/a1_performance_analysis.md" download>Download .md ↓</a></div></article>
+            <article class="research-archive-row"><div><strong>Initial buy-and-hold comparison</strong><p>A separate fixed-holdings comparison of the initial high-ROIC portfolio, the top-100 control, and SPY. Its 91.67% return is not the quarterly strategy's return.</p></div><div class="research-file-links"><a href="../reports/a1_buy_hold_comparison.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/a1_buy_hold_comparison.md" download>Download .md ↓</a></div></article>
+            <article class="research-archive-row"><div><strong>Independent performance validation</strong><p>Independent reconciliation of the saved quarterly performance calculations and annual-return outputs.</p></div><div class="research-file-links"><a href="../reports/stage7_independent_validation.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/stage7_independent_validation.md" download>Download .md ↓</a></div></article>
+          </div>
+        </section>
+
+        <section class="research-archive-group">
+          <h3>C. Attribution and Investment Interpretation</h3>
+          <div class="research-archive-list">
+            <article class="research-archive-row"><div><strong>Investment interpretation</strong><p>Examines security contributions, cohort and calendar-year patterns, concentration, and interpretation limits.</p></div><div class="research-file-links"><a href="../reports/stage8a_investment_interpretation.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/stage8a_investment_interpretation.md" download>Download .md ↓</a></div></article>
+            <article class="research-archive-row"><div><strong>Security attribution validation</strong><p>Checks individual security contributions against the underlying daily returns and documents attribution limitations.</p></div><div class="research-file-links"><a href="../reports/a1_security_attribution_validation.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/a1_security_attribution_validation.md" download>Download .md ↓</a></div></article>
+            <article class="research-archive-row"><div><strong>Relative attribution reconciliation</strong><p>Reconciles the daily relative-performance bridge and its relationship to portfolio-level returns.</p></div><div class="research-file-links"><a href="../reports/a1_relative_attribution_reconciliation.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/a1_relative_attribution_reconciliation.md" download>Download .md ↓</a></div></article>
+          </div>
+        </section>
+
+        <section class="research-archive-group">
+          <h3>D. Random Portfolio and Robustness Analysis</h3>
+          <div class="research-archive-list">
+            <article class="research-archive-row"><div><strong>Random portfolio analysis</strong><p>Compares the initial selection with 1,000 random 17-stock portfolios from the same initial universe, using matched holding and cost assumptions.</p></div><div class="research-file-links"><a href="../reports/stage9_random_portfolio_analysis.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/stage9_random_portfolio_analysis.md" download>Download .md ↓</a></div></article>
+            <article class="research-archive-row"><div><strong>Robustness and leave-one-out analysis</strong><p>Examines sensitivity to individual holdings and retrospective winner exclusions; these are diagnostics, not investable rules.</p></div><div class="research-file-links"><a href="../reports/stage10_robustness_analysis.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/stage10_robustness_analysis.md" download>Download .md ↓</a></div></article>
+          </div>
+        </section>
+
+        <section class="research-archive-group">
+          <h3>E. Technical Methodology</h3>
+          <div class="research-archive-list">
+            <article class="research-archive-row"><div><strong>Portfolio return engine validation</strong><p>Documents validation of the portfolio return engine, including input data, formation timing, weight drift, transaction costs, and remaining data limitations.</p></div><div class="research-file-links"><a href="../reports/portfolio_return_engine_validation.md" target="_blank" rel="noopener">Open ↗</a><a href="../reports/portfolio_return_engine_validation.md" download>Download .md ↓</a></div></article>
+          </div>
+        </section>
+      </div>
+
+      <div class="research-visual-archive">
+        <div class="research-visual-heading"><div class="research-page-label">Research Visualizations</div><p>Original PNG figures, grouped by topic. Click a preview to open the full-size original.</p></div>
+
+        <details class="research-visual-group" open>
+          <summary>Portfolio performance</summary>
+          <div class="research-visual-grid">
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage7_cumulative_wealth.png" target="_blank" rel="noopener"><img src="../reports/figures/stage7_cumulative_wealth.png" alt="Original figure: Quarterly strategy, equal-weighted control, and SPY cumulative wealth over time" loading="lazy"></a><figcaption><span>Cumulative wealth — quarterly strategy and benchmarks</span><a href="../reports/figures/stage7_cumulative_wealth.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage7_annual_returns.png" target="_blank" rel="noopener"><img src="../reports/figures/stage7_annual_returns.png" alt="Original figure: Annual returns for the quarterly strategy, equal-weighted control, and SPY" loading="lazy"></a><figcaption><span>Annual returns</span><a href="../reports/figures/stage7_annual_returns.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage7_cost_sensitivity.png" target="_blank" rel="noopener"><img src="../reports/figures/stage7_cost_sensitivity.png" alt="Original figure: Quarterly strategy performance at different transaction-cost assumptions" loading="lazy"></a><figcaption><span>Transaction-cost sensitivity</span><a href="../reports/figures/stage7_cost_sensitivity.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/a1_buy_hold_comparison.png" target="_blank" rel="noopener"><img src="../reports/figures/a1_buy_hold_comparison.png" alt="Original figure: Cumulative growth comparison including the initial buy-and-hold portfolios and benchmarks" loading="lazy"></a><figcaption><span>Initial buy-and-hold comparison</span><a href="../reports/figures/a1_buy_hold_comparison.png" download>Download PNG ↓</a></figcaption></figure>
+          </div>
+        </details>
+
+        <details class="research-visual-group">
+          <summary>Risk and drawdowns</summary>
+          <div class="research-visual-grid">
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage7_drawdown.png" target="_blank" rel="noopener"><img src="../reports/figures/stage7_drawdown.png" alt="Original figure: Quarterly strategy, top-100 control, and SPY drawdowns" loading="lazy"></a><figcaption><span>Quarterly strategy drawdowns</span><a href="../reports/figures/stage7_drawdown.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/a1_buy_hold_drawdowns.png" target="_blank" rel="noopener"><img src="../reports/figures/a1_buy_hold_drawdowns.png" alt="Original figure: Drawdown comparison for the initial buy-and-hold portfolios and benchmarks" loading="lazy"></a><figcaption><span>Buy-and-hold drawdowns</span><a href="../reports/figures/a1_buy_hold_drawdowns.png" download>Download PNG ↓</a></figcaption></figure>
+          </div>
+        </details>
+
+        <details class="research-visual-group">
+          <summary>Security attribution and contribution concentration</summary>
+          <div class="research-visual-grid">
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/a1_buy_hold_contributions.png" target="_blank" rel="noopener"><img src="../reports/figures/a1_buy_hold_contributions.png" alt="Original figure: Largest positive and negative security contributions in the buy-and-hold portfolio" loading="lazy"></a><figcaption><span>Positive and negative security contributions</span><a href="../reports/figures/a1_buy_hold_contributions.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage8a_top_contributors_detractors.png" target="_blank" rel="noopener"><img src="../reports/figures/stage8a_top_contributors_detractors.png" alt="Original figure: Top positive and negative security contributions" loading="lazy"></a><figcaption><span>Top contributors and detractors</span><a href="../reports/figures/stage8a_top_contributors_detractors.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage8a_calendar_year_attribution.png" target="_blank" rel="noopener"><img src="../reports/figures/stage8a_calendar_year_attribution.png" alt="Original figure: Annual chain-linked portfolio contribution by security" loading="lazy"></a><figcaption><span>Calendar-year attribution by security</span><a href="../reports/figures/stage8a_calendar_year_attribution.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage8a_cohort_heatmap.png" target="_blank" rel="noopener"><img src="../reports/figures/stage8a_cohort_heatmap.png" alt="Original figure: Security contributions across quarterly formation cohorts" loading="lazy"></a><figcaption><span>Formation-cohort contribution heatmap</span><a href="../reports/figures/stage8a_cohort_heatmap.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage8a_control_relative_attribution.png" target="_blank" rel="noopener"><img src="../reports/figures/stage8a_control_relative_attribution.png" alt="Original figure: Largest positive and negative matched-name contributions relative to the top-100 control" loading="lazy"></a><figcaption><span>Control-relative attribution</span><a href="../reports/figures/stage8a_control_relative_attribution.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage8a_contribution_concentration.png" target="_blank" rel="noopener"><img src="../reports/figures/stage8a_contribution_concentration.png" alt="Original figure: Concentration of security contributions across holdings" loading="lazy"></a><figcaption><span>Quarterly-strategy contribution concentration</span><a href="../reports/figures/stage8a_contribution_concentration.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage10_contribution_concentration.png" target="_blank" rel="noopener"><img src="../reports/figures/stage10_contribution_concentration.png" alt="Original figure: Buy-and-hold contribution concentration compared with saved random portfolios" loading="lazy"></a><figcaption><span>Buy-and-hold contribution concentration</span><a href="../reports/figures/stage10_contribution_concentration.png" download>Download PNG ↓</a></figcaption></figure>
+          </div>
+        </details>
+
+        <details class="research-visual-group">
+          <summary>Random portfolio comparison</summary>
+          <div class="research-visual-grid">
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage9_return_distribution.png" target="_blank" rel="noopener"><img src="../reports/figures/stage9_return_distribution.png" alt="Original figure: Total-return distributions for 1,000 random 17-stock portfolios, with the high-ROIC buy-and-hold result and benchmarks marked" loading="lazy"></a><figcaption><span>Random total-return distributions</span><a href="../reports/figures/stage9_return_distribution.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage9_cagr_distribution.png" target="_blank" rel="noopener"><img src="../reports/figures/stage9_cagr_distribution.png" alt="Original figure: CAGR distributions for random 17-stock portfolios and comparison portfolios" loading="lazy"></a><figcaption><span>Random CAGR distributions</span><a href="../reports/figures/stage9_cagr_distribution.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage9_a1bh_percentile.png" target="_blank" rel="noopener"><img src="../reports/figures/stage9_a1bh_percentile.png" alt="Original figure: Empirical percentile position of the initial high-ROIC buy-and-hold portfolio among random portfolios" loading="lazy"></a><figcaption><span>High-ROIC portfolio empirical percentile</span><a href="../reports/figures/stage9_a1bh_percentile.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage9_concentration_comparison.png" target="_blank" rel="noopener"><img src="../reports/figures/stage9_concentration_comparison.png" alt="Original figure: Concentration measures compared with the saved random-portfolio distribution" loading="lazy"></a><figcaption><span>Random-portfolio concentration comparison</span><a href="../reports/figures/stage9_concentration_comparison.png" download>Download PNG ↓</a></figcaption></figure>
+          </div>
+        </details>
+
+        <details class="research-visual-group">
+          <summary>Robustness and winner exclusion</summary>
+          <div class="research-visual-grid">
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage10_leave_one_out.png" target="_blank" rel="noopener"><img src="../reports/figures/stage10_leave_one_out.png" alt="Original figure: Buy-and-hold return sensitivity when each holding is excluded one at a time" loading="lazy"></a><figcaption><span>Leave-one-out sensitivity</span><a href="../reports/figures/stage10_leave_one_out.png" download>Download PNG ↓</a></figcaption></figure>
+            <figure class="research-figure"><a class="research-figure-preview" href="../reports/figures/stage10_winner_exclusion.png" target="_blank" rel="noopener"><img src="../reports/figures/stage10_winner_exclusion.png" alt="Original figure: Buy-and-hold return after ex-post exclusion of the largest realized contributors" loading="lazy"></a><figcaption><span>Ex-post winner exclusion</span><a href="../reports/figures/stage10_winner_exclusion.png" download>Download PNG ↓</a></figcaption></figure>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="research-page-section research-page-future" id="future-research">
+      <div class="research-page-label">10 / Future Research</div>
+      <h2>Questions for another study.</h2>
+      <p>Potential future directions—not completed findings—include additional quality-related experiments; valuation strategies using P/E, EV/EBIT, P/FCF, and free-cash-flow yield; and a separate study of stocks following a 20% drawdown.</p>
+    </section>
+
+    <footer class="research-page-footer"><a href="../index.html#research">← Back to Independent Research</a><a href="../index.html">Home</a></footer>
+  </main>
+</body>
+</html>
