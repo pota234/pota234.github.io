@@ -55,6 +55,20 @@
     <section class="resource-section" id="investing"><div class="wrap resource-inner">
       <div class="section-label">03 / My investment journey</div>
       <div class="section-heading"><h2>A place for the work behind the ideas.</h2><p class="section-deck">These are some of the tools, models, and records I use to research companies, evaluate investment opportunities, and document how my thinking evolves over time.</p></div>
+      <div class="investment-featured" aria-label="Featured investment projects">
+        <article class="investment-feature">
+          <div class="investment-feature-meta"><span>FEATURED PROJECT 01</span><span>PERSONAL STORY</span></div>
+          <h3>Investment Journey</h3>
+          <p>A personal account of how I started investing, the mistakes I made, the experiences that shaped my thinking, and the principles that guide my investment decisions today.</p>
+          <a href="projects/investment-journey.html">Explore my journey <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="investment-feature investment-feature-secondary">
+          <div class="investment-feature-meta"><span>FEATURED PROJECT 02</span><span>VALUATION CASE STUDY</span></div>
+          <h3>Netflix DCF Project</h3>
+          <p>A detailed Discounted Cash Flow valuation of Netflix, examining its future cash flow generation, operating assumptions, reinvestment requirements, cost of capital, and intrinsic value.</p>
+          <a href="projects/netflix-dcf.html">Explore the valuation <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
       <div class="resource-grid">
         <article class="resource-card"><div class="resource-art art-dcf"><span>VALUATION</span><strong>DCF Models</strong><small>Assumptions · Scenarios · Sensitivity</small></div><div class="resource-content"><div class="eyebrow">Financial modelling</div><p>This is the Sheets I use to calculate the intrinsic values of my holdings, or any other companies I'm interested in. I typically use a 10-year time horizon and use my own discount rate, since the WACC's calculation uses beta, which measures volatility, which I don't think reflects the true risk of a company.</p><a href="https://docs.google.com/spreadsheets/d/1cazbBGVF4WboubCYhi-youDSpbvvVj8d8xdjfeI-AVI/edit?usp=sharing" target="_blank" rel="noopener">Explore the models ↗</a></div></article>
         <article class="resource-card"><div class="resource-art art-journal"><span>NOTES TO SELF</span><strong>Investment<br>Journal</strong><small>Theses · Updates · What changed?</small></div><div class="resource-content"><div class="eyebrow">Ongoing notes</div><p>I keep this journal to document my thoughts and reasoning on companies I research, especially when it comes to newly released quarterly earnings. When a stock I own underperforms, I can dive deeper into both the positive and negative sides of the company and evaluate what to do next.</p><a href="https://docs.google.com/document/d/1IptyO6tmfiTgtTYssJqyftdIzxiLSa5Akkei9Q8j8Mk/edit?usp=sharing" target="_blank" rel="noopener">Read the journal ↗</a></div></article>
@@ -71,7 +85,27 @@
   </div>
 </article>
       </div>
-    </div></section>
+          <section class="allocation-overview" aria-labelledby="allocation-title">
+        <div class="allocation-heading">
+          <div>
+            <div class="eyebrow">Live portfolio overview</div>
+            <h3 id="allocation-title">Portfolio allocation</h3>
+          </div>
+          <p>Current weights from my Google Sheet.</p>
+        </div>
+        <div class="allocation-view" id="allocation-view" aria-busy="true" hidden>
+          <div class="allocation-chart-column">
+            <div class="allocation-donut" id="allocation-donut" role="img" aria-label="Portfolio allocation chart is loading">
+              <div class="allocation-donut-center"><strong id="allocation-total">—</strong><span>Total allocation</span></div>
+            </div>
+            <p class="allocation-updated" id="allocation-updated" hidden></p>
+          </div>
+          <ol class="allocation-legend" id="allocation-legend" aria-label="Portfolio holdings ranked by allocation"></ol>
+        </div>
+        <p class="allocation-status" id="allocation-status" role="status" aria-live="polite">Loading current portfolio allocations…</p>
+        <noscript><p class="allocation-noscript">Enable JavaScript to view the live portfolio allocation chart.</p></noscript>
+      </section>
+      </div></section>
 
     <section class="section wrap" id="lsis">
       <div class="section-label">04 / Competition & application</div>
@@ -209,6 +243,7 @@
 </section>
     <footer class="footer wrap" id="contact"><div><div class="section-label">07 / Say hello</div><h2>Thanks for stopping by.</h2><p>If something here interests you, I'd be happy to talk.</p></div><div class="footer-links"><a href="mailto:amadeusdarwin8168@gmail.com">Email ↗</a><a href="#home">Back to top ↑</a><span>© 2026 Amadeus Darwin Hadian</span></div></footer>
   </main>
+  <script src="assets/portfolio-allocation.js"></script>
   <script>
     const toggle=document.querySelector('.menu-toggle'); const nav=document.querySelector('.nav-links');
     toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
@@ -218,6 +253,7 @@
   </script>
 </body>
 </html>
+
 
 
 
