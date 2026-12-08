@@ -1163,3 +1163,42 @@ h1,h2,h3,p,small,figcaption,.hero-intro,.portrait-note,.section-deck,.wealth-bot
     grid-template-columns: 1fr;
   }
 }
+/* Investment Journey — Chapter 02 and 04 layout fix */
+.journey-page .journey-chapter-alt > .journey-chapter-grid {
+  display: grid;
+  width: min(1120px, calc(100% - 56px));
+  margin-inline: auto;
+  grid-template-columns: 170px minmax(0, 800px);
+  column-gap: clamp(28px, 4vw, 64px);
+  justify-content: center;
+  align-items: start;
+}
+
+.journey-page .journey-chapter-alt .journey-chapter-copy {
+  width: 100%;
+  max-width: 800px;
+  min-width: 0;
+}
+
+.journey-page .journey-chapter-alt .journey-thoughts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.journey-page .journey-chapter-alt .journey-thoughts blockquote {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 760px) {
+  .journey-page .journey-chapter-alt > .journey-chapter-grid {
+    width: calc(100% - 36px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+}
+/* Definitive fix: prevent the outer section from creating a second grid */
+.journey-page section.journey-chapter.journey-chapter-alt {
+  display: block !important;
+}
